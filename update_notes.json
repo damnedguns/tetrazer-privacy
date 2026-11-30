@@ -1,0 +1,38 @@
+{
+  "title": {
+    "en": "STORY OF MY LIFE",
+    "fr": "STORY OF MY LIFE",
+    "es": "STORY OF MY LIFE",
+    "it": "STORY OF MY LIFE",
+    "ja": "STORY OF MY LIFE",
+    "ko": "STORY OF MY LIFE",
+    "zh": "STORY OF MY LIFE",
+    "th": "STORY OF MY LIFE"
+  },
+  "notes": {
+    "fr": [
+      "Fix de la progression en mode histoire"
+    ],
+    "en": [
+      "Fixed Story Mode progression saving after Game Over"
+    ],
+    "es": [
+      "Corrección del guardado de progreso en el modo Historia"
+    ],
+    "it": [
+      "Corretto il salvataggio dei progressi in modalità Storia"
+    ],
+    "ja": [
+      "ストーリーモードの進行状況の保存を修正"
+    ],
+    "ko": [
+      "스토리 모드 진행 상황 저장 오류 수정"
+    ],
+    "zh": [
+      "修复了故事模式进度保存问题"
+    ],
+    "th": [
+      "แก้ไขปัญหาการบันทึกความคืบหน้าในโหมดเนื้อเรื่อง"
+    ]
+  }
+}
