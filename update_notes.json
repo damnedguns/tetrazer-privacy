@@ -1,38 +1,54 @@
 {
   "title": {
-    "en": "STORY OF MY LIFE",
-    "fr": "STORY OF MY LIFE",
-    "es": "STORY OF MY LIFE",
-    "it": "STORY OF MY LIFE",
-    "ja": "STORY OF MY LIFE",
-    "ko": "STORY OF MY LIFE",
-    "zh": "STORY OF MY LIFE",
-    "th": "STORY OF MY LIFE"
+    "en": "SMOOTH OPERATOR",
+    "fr": "SMOOTH OPERATOR",
+    "es": "SMOOTH OPERATOR",
+    "it": "SMOOTH OPERATOR",
+    "ja": "SMOOTH OPERATOR",
+    "ko": "SMOOTH OPERATOR",
+    "zh": "SMOOTH OPERATOR",
+    "th": "SMOOTH OPERATOR"
   },
   "notes": {
     "fr": [
-      "Fix de la progression en mode histoire"
+      "Nouveaux Défis du jour plus variés et relevés (Combo x4, 14 formes, Zéro brèche, 6000/9000 pts)",
+      "Effet Fever sur Combo x5+, encouragements sur les gros scores et Meilleur Combo au bilan",
+      "Progression des mises à jour dans la popin et nouvelle icône sur les notifications"
     ],
     "en": [
-      "Fixed Story Mode progression saving after Game Over"
+      "New tougher Daily Challenges (x4 Combo, 14 Shapes, Zero Breach, 6,000/9,000 pts)",
+      "Fever edge glow on x5+ Combos, score cheers, and Best Combo stat on results",
+      "In-popup update download progress and new Tetrazer ship notification icon"
     ],
     "es": [
-      "Corrección del guardado de progreso en el modo Historia"
+      "Nuevos Desafíos diarios más variados y exigentes (Combo x4, 14 formas, Cero brechas, 6000/9000 pts)",
+      "Efecto Fever en Combo x5+, ánimos al lograr grandes puntuaciones y Mejor Combo en el resumen",
+      "Progreso de actualización dentro de la ventana emergente y nuevo icono de notificación"
     ],
     "it": [
-      "Corretto il salvataggio dei progressi in modalità Storia"
+      "Nuove Sfide giornaliere più varie e impegnative (Combo x4, 14 forme, Zero brecce, 6000/9000 pt)",
+      "Effetto Fever su Combo x5+, incoraggiamenti per i grandi punteggi e Miglior Combo nel riepilogo",
+      "Avanzamento dell'aggiornamento nel popup e nuova icona nave per le notifiche"
     ],
     "ja": [
-      "ストーリーモードの進行状況の保存を修正"
+      "デイリーチャレンジに新ミッション追加（コンボx4、14図形消去、ノーブレイク、高スコア）",
+      "コンボx5+のフィーバー演出、高スコア祝福メッセージ、最大コンボ表示を追加",
+      "ポップアップ内での更新進行表示と新しい通知アイコンに対応"
     ],
     "ko": [
-      "스토리 모드 진행 상황 저장 오류 수정"
+      "더 다양하고 도전적인 일일 챌린지 추가 (x4 콤보, 도형 14개, 돌파 0회, 6000/9000점)",
+      "x5+ 콤보 피버 연출, 고득점 축하 메시지 및 결과 화면 최고 콤보 표시 추가",
+      "팝업 내 업데이트 진행 표시 및 새로운 알림 아이콘 적용"
     ],
     "zh": [
-      "修复了故事模式进度保存问题"
+      "新增更丰富且更具挑战性的每日挑战（x4连击、消除14个图形、零突破、6000/9000分）",
+      "新增 x5+ 连击狂热特效、高分喝彩提示及结算界面最高连击统计",
+      "更新进度直接显示在弹窗内，并更换全新通知图标"
     ],
     "th": [
-      "แก้ไขปัญหาการบันทึกความคืบหน้าในโหมดเนื้อเรื่อง"
+      "เพิ่มภารกิจท้าทายประจำวันแบบใหม่ที่ท้าทายขึ้น (คอมโบ x4, ทำลาย 14 ชิ้น, ไร้รอยรั่ว, 6000/9000 แต้ม)",
+      "เพิ่มเอฟเฟกต์ Fever เมื่อคอมโบ x5+, ข้อความชมเชยเมื่อทำคะแนนสูง และสถิติคอมโบสูงสุด",
+      "แสดงแถบดาวน์โหลดอัปเดตในป๊อปอัป พร้อมไอคอนแจ้งเตือนรูปยานใหม่"
     ]
   }
 }
