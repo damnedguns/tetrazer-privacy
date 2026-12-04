@@ -1,54 +1,46 @@
 {
   "title": {
-    "en": "SMOOTH OPERATOR",
-    "fr": "SMOOTH OPERATOR",
-    "es": "SMOOTH OPERATOR",
-    "it": "SMOOTH OPERATOR",
-    "ja": "SMOOTH OPERATOR",
-    "ko": "SMOOTH OPERATOR",
-    "zh": "SMOOTH OPERATOR",
-    "th": "SMOOTH OPERATOR"
+    "en": "WINTER OVERCHARGE",
+    "fr": "OVERCHARGE HIVERNAL",
+    "es": "OVERCHARGE INVERNAL",
+    "it": "OVERCHARGE INVERNALE",
+    "ja": "ウィンター・オーバーチャージ",
+    "ko": "윈터 오버차지",
+    "zh": "冬日过载",
+    "th": "OVERCHARGE ฤดูหนาว"
   },
   "notes": {
     "fr": [
-      "Nouveaux Défis du jour plus variés et relevés (Combo x4, 14 formes, Zéro brèche, 6000/9000 pts)",
-      "Effet Fever sur Combo x5+, encouragements sur les gros scores et Meilleur Combo au bilan",
-      "Progression des mises à jour dans la popin et nouvelle icône sur les notifications"
+      "Nouveau mode Overcharge : un nouveau spécial déclenche le mode mitrailleuse pour pulvériser blocs, tirs ennemis, Fonceurs et Pourfendeurs !",
+      "Améliorations de l'interface & correctifs."
     ],
     "en": [
-      "New tougher Daily Challenges (x4 Combo, 14 Shapes, Zero Breach, 6,000/9,000 pts)",
-      "Fever edge glow on x5+ Combos, score cheers, and Best Combo stat on results",
-      "In-popup update download progress and new Tetrazer ship notification icon"
+      "New Overcharge mode: a new special triggers rapid-fire machine-gun mode to blast through blocks, enemy shots, Chargers, and Slashers!",
+      "UI improvements & bug fixes."
     ],
     "es": [
-      "Nuevos Desafíos diarios más variados y exigentes (Combo x4, 14 formas, Cero brechas, 6000/9000 pts)",
-      "Efecto Fever en Combo x5+, ánimos al lograr grandes puntuaciones y Mejor Combo en el resumen",
-      "Progreso de actualización dentro de la ventana emergente y nuevo icono de notificación"
+      "Nuevo modo Overcharge: un nuevo especial activa el modo ametralladora para pulverizar bloques, disparos enemigos, Embestidores y Tajadores.",
+      "Mejoras de interfaz y correcciones."
     ],
     "it": [
-      "Nuove Sfide giornaliere più varie e impegnative (Combo x4, 14 forme, Zero brecce, 6000/9000 pt)",
-      "Effetto Fever su Combo x5+, incoraggiamenti per i grandi punteggi e Miglior Combo nel riepilogo",
-      "Avanzamento dell'aggiornamento nel popup e nuova icona nave per le notifiche"
+      "Nuova modalità Overcharge: un nuovo speciale attiva la modalità mitragliatrice per polverizzare blocchi, colpi nemici, Assaltatori e Squarciatori!",
+      "Miglioramenti dell'interfaccia e correzioni."
     ],
     "ja": [
-      "デイリーチャレンジに新ミッション追加（コンボx4、14図形消去、ノーブレイク、高スコア）",
-      "コンボx5+のフィーバー演出、高スコア祝福メッセージ、最大コンボ表示を追加",
-      "ポップアップ内での更新進行表示と新しい通知アイコンに対応"
+      "新オーバーチャージモード：新たなスペシャルで連射マシンガンモードを発動し、ブロックや敵弾、突撃・斬撃編隊を粉砕！",
+      "UI改善と不具合修正。"
     ],
     "ko": [
-      "더 다양하고 도전적인 일일 챌린지 추가 (x4 콤보, 도형 14개, 돌파 0회, 6000/9000점)",
-      "x5+ 콤보 피버 연출, 고득점 축하 메시지 및 결과 화면 최고 콤보 표시 추가",
-      "팝업 내 업데이트 진행 표시 및 새로운 알림 아이콘 적용"
+      "신규 오버차지 모드: 새로운 스페셜로 기관포 연사 모드를 발동해 블록, 적 탄환, 돌격/참격 편대를 분쇄하세요!",
+      "UI 개선 및 버그 수정."
     ],
     "zh": [
-      "新增更丰富且更具挑战性的每日挑战（x4连击、消除14个图形、零突破、6000/9000分）",
-      "新增 x5+ 连击狂热特效、高分喝彩提示及结算界面最高连击统计",
-      "更新进度直接显示在弹窗内，并更换全新通知图标"
+      "全新过载模式：全新特技触发机枪连射模式，粉碎方块、敌弹以及冲锋/斩击编队！",
+      "界面优化与问题修复。"
     ],
     "th": [
-      "เพิ่มภารกิจท้าทายประจำวันแบบใหม่ที่ท้าทายขึ้น (คอมโบ x4, ทำลาย 14 ชิ้น, ไร้รอยรั่ว, 6000/9000 แต้ม)",
-      "เพิ่มเอฟเฟกต์ Fever เมื่อคอมโบ x5+, ข้อความชมเชยเมื่อทำคะแนนสูง และสถิติคอมโบสูงสุด",
-      "แสดงแถบดาวน์โหลดอัปเดตในป๊อปอัป พร้อมไอคอนแจ้งเตือนรูปยานใหม่"
+      "โหมด Overcharge ใหม่: สกิลพิเศษใหม่เปิดโหมดปืนกลรัวเพื่อทำลายบล็อก กระสุนศัตรู และรูปขบวนพิเศษ!",
+      "ปรับปรุงอินเทอร์เฟซและแก้ไขข้อผิดพลาด"
     ]
   }
 }
