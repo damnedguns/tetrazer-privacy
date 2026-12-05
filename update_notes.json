@@ -1,45 +1,101 @@
 {
   "title": {
     "en": "WINTER OVERCHARGE",
+    "EN": "WINTER OVERCHARGE",
     "fr": "OVERCHARGE HIVERNAL",
+    "FR": "OVERCHARGE HIVERNAL",
     "es": "OVERCHARGE INVERNAL",
+    "ES": "OVERCHARGE INVERNAL",
     "it": "OVERCHARGE INVERNALE",
+    "IT": "OVERCHARGE INVERNALE",
     "ja": "ウィンター・オーバーチャージ",
+    "JA": "ウィンター・オーバーチャージ",
     "ko": "윈터 오버차지",
+    "KO": "윈터 오버차지",
     "zh": "冬日过载",
-    "th": "OVERCHARGE ฤดูหนาว"
+    "ZH": "冬日过载",
+    "th": "OVERCHARGE ฤดูหนาว",
+    "TH": "OVERCHARGE ฤดูหนาว"
   },
   "notes": {
     "fr": [
-      "Nouveau mode Overcharge : un nouveau spécial déclenche le mode mitrailleuse pour pulvériser blocs, tirs ennemis, Fonceurs et Pourfendeurs !",
-      "Améliorations de l'interface & correctifs."
+      "Nouveau mode Overcharge : canons lourds mitrailleuse (5 s)",
+      "Pulvérisez blocs, tirs ennemis, Fonceurs et Pourfendeurs",
+      "Améliorations de l'interface et correctifs"
+    ],
+    "FR": [
+      "Nouveau mode Overcharge : canons lourds mitrailleuse (5 s)",
+      "Pulvérisez blocs, tirs ennemis, Fonceurs et Pourfendeurs",
+      "Améliorations de l'interface et correctifs"
     ],
     "en": [
-      "New Overcharge mode: a new special triggers rapid-fire machine-gun mode to blast through blocks, enemy shots, Chargers, and Slashers!",
-      "UI improvements & bug fixes."
+      "New Overcharge mode: heavy rapid-fire cannons (5s)",
+      "Blast through blocks, enemy shots, Chargers & Slashers",
+      "Interface improvements and bug fixes"
+    ],
+    "EN": [
+      "New Overcharge mode: heavy rapid-fire cannons (5s)",
+      "Blast through blocks, enemy shots, Chargers & Slashers",
+      "Interface improvements and bug fixes"
     ],
     "es": [
-      "Nuevo modo Overcharge: un nuevo especial activa el modo ametralladora para pulverizar bloques, disparos enemigos, Embestidores y Tajadores.",
-      "Mejoras de interfaz y correcciones."
+      "Nuevo modo Overcharge: cañones pesados ametralladora (5 s)",
+      "Pulveriza bloques, disparos, Embestidores y Tajadores",
+      "Mejoras de interfaz y correcciones"
+    ],
+    "ES": [
+      "Nuevo modo Overcharge: cañones pesados ametralladora (5 s)",
+      "Pulveriza bloques, disparos, Embestidores y Tajadores",
+      "Mejoras de interfaz y correcciones"
     ],
     "it": [
-      "Nuova modalità Overcharge: un nuovo speciale attiva la modalità mitragliatrice per polverizzare blocchi, colpi nemici, Assaltatori e Squarciatori!",
-      "Miglioramenti dell'interfaccia e correzioni."
+      "Nuova modalità Overcharge: cannoni pesanti rapidi (5 s)",
+      "Polverizza blocchi, colpi, Assaltatori e Squarciatori",
+      "Miglioramenti dell'interfaccia e correzioni"
+    ],
+    "IT": [
+      "Nuova modalità Overcharge: cannoni pesanti rapidi (5 s)",
+      "Polverizza blocchi, colpi, Assaltatori e Squarciatori",
+      "Miglioramenti dell'interfaccia e correzioni"
     ],
     "ja": [
-      "新オーバーチャージモード：新たなスペシャルで連射マシンガンモードを発動し、ブロックや敵弾、突撃・斬撃編隊を粉砕！",
-      "UI改善と不具合修正。"
+      "新オーバーチャージ：連射重プラズマ砲（5秒）",
+      "ブロック・敵弾・突撃＆斬撃編隊を一掃！",
+      "UI改善と不具合修正"
+    ],
+    "JA": [
+      "新オーバーチャージ：連射重プラズマ砲（5秒）",
+      "ブロック・敵弾・突撃＆斬撃編隊を一掃！",
+      "UI改善と不具合修正"
     ],
     "ko": [
-      "신규 오버차지 모드: 새로운 스페셜로 기관포 연사 모드를 발동해 블록, 적 탄환, 돌격/참격 편대를 분쇄하세요!",
-      "UI 개선 및 버그 수정."
+      "신규 오버차지: 연사 중형 플라즈마포 (5초)",
+      "블록, 적 탄환, 돌격/참격 편대를 분쇄!",
+      "UI 개선 및 버그 수정"
+    ],
+    "KO": [
+      "신규 오버차지: 연사 중형 플라즈마포 (5초)",
+      "블록, 적 탄환, 돌격/참격 편대를 분쇄!",
+      "UI 개선 및 버그 수정"
     ],
     "zh": [
-      "全新过载模式：全新特技触发机枪连射模式，粉碎方块、敌弹以及冲锋/斩击编队！",
-      "界面优化与问题修复。"
+      "全新过载模式：双联重型连射火炮（5秒）",
+      "粉碎方块、敌弹及冲锋/斩击编队！",
+      "界面优化与问题修复"
+    ],
+    "ZH": [
+      "全新过载模式：双联重型连射火炮（5秒）",
+      "粉碎方块、敌弹及冲锋/斩击编队！",
+      "界面优化与问题修复"
     ],
     "th": [
-      "โหมด Overcharge ใหม่: สกิลพิเศษใหม่เปิดโหมดปืนกลรัวเพื่อทำลายบล็อก กระสุนศัตรู และรูปขบวนพิเศษ!",
+      "โหมด Overcharge ใหม่: ปืนใหญ่พลาสมาคู่ (5 วินาที)",
+      "ทำลายบล็อก กระสุนศัตรู และรูปขบวนพิเศษ!",
+      "ปรับปรุงอินเทอร์เฟซและแก้ไขข้อผิดพลาด"
+    ],
+    "TH": [
+      "โหมด Overcharge ใหม่: ปืนใหญ่พลาสมาคู่ (5 วินาที)",
+      "ทำลายบล็อก กระสุนศัตรู และรูปขบวนพิเศษ!",
       "ปรับปรุงอินเทอร์เฟซและแก้ไขข้อผิดพลาด"
     ]
   }
