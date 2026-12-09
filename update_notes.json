@@ -1,102 +1,70 @@
 {
   "title": {
-    "FR": "SENSATIONS ARCADE 1.2.11",
-    "fr": "SENSATIONS ARCADE 1.2.11",
-    "EN": "ARCADE FEEL 1.2.11",
-    "en": "ARCADE FEEL 1.2.11",
-    "ES": "TOQUE ARCADE 1.2.11",
-    "es": "TOQUE ARCADE 1.2.11",
-    "IT": "FEELING ARCADE 1.2.11",
-    "it": "FEELING ARCADE 1.2.11",
-    "JA": "ARCADE FEEL 1.2.11",
-    "ja": "ARCADE FEEL 1.2.11",
-    "KO": "ARCADE FEEL 1.2.11",
-    "ko": "ARCADE FEEL 1.2.11",
-    "ZH": "ARCADE FEEL 1.2.11",
-    "zh": "ARCADE FEEL 1.2.11",
-    "TH": "ARCADE FEEL 1.2.11",
-    "th": "ARCADE FEEL 1.2.11"
+    "FR": "MISE À JOUR 1.2.11",
+    "fr": "MISE À JOUR 1.2.11",
+    "EN": "UPDATE 1.2.11",
+    "en": "UPDATE 1.2.11",
+    "ES": "ACTUALIZACIÓN 1.2.11",
+    "es": "ACTUALIZACIÓN 1.2.11",
+    "IT": "AGGIORNAMENTO 1.2.11",
+    "it": "AGGIORNAMENTO 1.2.11",
+    "JA": "UPDATE 1.2.11",
+    "ja": "UPDATE 1.2.11",
+    "KO": "UPDATE 1.2.11",
+    "ko": "UPDATE 1.2.11",
+    "ZH": "UPDATE 1.2.11",
+    "zh": "UPDATE 1.2.11",
+    "TH": "UPDATE 1.2.11",
+    "th": "UPDATE 1.2.11"
   },
   "notes": {
     "FR": [
-      "Tirs tactiles encore plus réactifs : tir immédiat même au ras du vaisseau et enchaînements plus rapides.",
-      "Sensations arcade renforcées : impact sur les gros combos, signal sonore Overcharge prêt et objectif du rang suivant.",
-      "Classement mondial avec défilement automatique façon borne d'arcade et guide visuel amélioré."
+      "Correctifs et améliorations de confort en jeu."
     ],
     "fr": [
-      "Tirs tactiles encore plus réactifs : tir immédiat même au ras du vaisseau et enchaînements plus rapides.",
-      "Sensations arcade renforcées : impact sur les gros combos, signal sonore Overcharge prêt et objectif du rang suivant.",
-      "Classement mondial avec défilement automatique façon borne d'arcade et guide visuel amélioré."
+      "Correctifs et améliorations de confort en jeu."
     ],
     "EN": [
-      "Even more responsive touch firing: instant shots even close to the ship and faster rapid taps.",
-      "Enhanced arcade feel: punchy impact on big combos, Overcharge ready chime and next-rank goal.",
-      "World leaderboard with arcade-style auto-scroll and improved visual guide."
+      "Bug fixes and gameplay enhancements."
     ],
     "en": [
-      "Even more responsive touch firing: instant shots even close to the ship and faster rapid taps.",
-      "Enhanced arcade feel: punchy impact on big combos, Overcharge ready chime and next-rank goal.",
-      "World leaderboard with arcade-style auto-scroll and improved visual guide."
+      "Bug fixes and gameplay enhancements."
     ],
     "ES": [
-      "Disparos táctiles aún más rápidos: tiro inmediato incluso cerca de la nave y ráfagas más ágiles.",
-      "Sensación arcade reforzada: impacto en grandes combos, aviso sonoro de Overcharge y objetivo del siguiente puesto.",
-      "Clasificación mundial con desplazamiento automático estilo arcade y guía visual mejorada."
+      "Correcciones de errores y mejoras generales."
     ],
     "es": [
-      "Disparos táctiles aún más rápidos: tiro inmediato incluso cerca de la nave y ráfagas más ágiles.",
-      "Sensación arcade reforzada: impacto en grandes combos, aviso sonoro de Overcharge y objetivo del siguiente puesto.",
-      "Clasificación mundial con desplazamiento automático estilo arcade y guía visual mejorada."
+      "Correcciones de errores y mejoras generales."
     ],
     "IT": [
-      "Tiri touch ancora più reattivi: fuoco immediato anche vicino alla nave e raffiche più veloci.",
-      "Sensazioni arcade potenziate: impatto sulle grandi combo, segnale sonoro Overcharge pronto e obiettivo grado successivo.",
-      "Classifica mondiale con scorrimento automatico in stile arcade e guida visiva migliorata."
+      "Correzioni di bug e miglioramenti generali."
     ],
     "it": [
-      "Tiri touch ancora più reattivi: fuoco immediato anche vicino alla nave e raffiche più veloci.",
-      "Sensazioni arcade potenziate: impatto sulle grandi combo, segnale sonoro Overcharge pronto e obiettivo grado successivo.",
-      "Classifica mondiale con scorrimento automatico in stile arcade e guida visiva migliorata."
+      "Correzioni di bug e miglioramenti generali."
     ],
     "JA": [
-      "タッチ射撃がさらに軽快に：自機直前でも即座に射撃でき、連打もよりスムーズ。",
-      "アーケード感を強化：大コンボ時のヒット感、オーバーチャージ準備完了サウンド、次の順位目標を表示。",
-      "アーケード風の自動スクロール付きランキングと視認性の高いガイドを改善。"
+      "不具合の修正とプレイ感の改善。"
     ],
     "ja": [
-      "タッチ射撃がさらに軽快に：自機直前でも即座に射撃でき、連打もよりスムーズ。",
-      "アーケード感を強化：大コンボ時のヒット感、オーバーチャージ準備完了サウンド、次の順位目標を表示。",
-      "アーケード風の自動スクロール付きランキングと視認性の高いガイドを改善。"
+      "不具合の修正とプレイ感の改善。"
     ],
     "KO": [
-      "더 빨라진 터치 사격: 기체 바로 앞에서도 즉시 발사되며 연타 반응이 더욱 부드러워졌습니다.",
-      "강화된 아케이드 타격감: 대형 콤보 임팩트, 오버차지 준비 알림음 및 다음 순위 목표 표시.",
-      "아케이드 스타일 자동 스크롤 랭킹과 개선된 시각 가이드를 제공합니다."
+      "버그 수정 및 게임플레이 개선."
     ],
     "ko": [
-      "더 빨라진 터치 사격: 기체 바로 앞에서도 즉시 발사되며 연타 반응이 더욱 부드러워졌습니다.",
-      "강화된 아케이드 타격감: 대형 콤보 임팩트, 오버차지 준비 알림음 및 다음 순위 목표 표시.",
-      "아케이드 스타일 자동 스크롤 랭킹과 개선된 시각 가이드를 제공합니다."
+      "버그 수정 및 게임플레이 개선."
     ],
     "ZH": [
-      "触控射击更灵敏：贴近战机也能即时开火，连点叠砖更流畅。",
-      "强化街机打击感：大招连击顿挫、过载就绪音效与下一名次目标提示。",
-      "街机风格自动滚动全球排行榜，并优化新手视觉引导。"
+      "问题修复与游戏体验优化。"
     ],
     "zh": [
-      "触控射击更灵敏：贴近战机也能即时开火，连点叠砖更流畅。",
-      "强化街机打击感：大招连击顿挫、过载就绪音效与下一名次目标提示。",
-      "街机风格自动滚动全球排行榜，并优化新手视觉引导。"
+      "问题修复与游戏体验优化。"
     ],
     "TH": [
-      "การยิงแบบสัมผัสตอบสนองไวขึ้น: ยิงได้ทันทีแม้ใกล้ยานและกดยิงต่อเนื่องได้เร็วขึ้น",
-      "เพิ่มฟีลอาร์เคด: แรงปะทะตอนคอมโบใหญ่ เสียงแจ้งเตือน Overcharge พร้อม และเป้าหมายอันดับถัดไป",
-      "ตารางคะแนนโลกแบบเลื่อนอัตโนมัติสไตล์ตู้อาร์เคดพร้อมไกด์นำสายตาที่ชัดขึ้น"
+      "แก้ไขข้อผิดพลาดและปรับปรุงประสบการณ์การเล่น"
     ],
     "th": [
-      "การยิงแบบสัมผัสตอบสนองไวขึ้น: ยิงได้ทันทีแม้ใกล้ยานและกดยิงต่อเนื่องได้เร็วขึ้น",
-      "เพิ่มฟีลอาร์เคด: แรงปะทะตอนคอมโบใหญ่ เสียงแจ้งเตือน Overcharge พร้อม และเป้าหมายอันดับถัดไป",
-      "ตารางคะแนนโลกแบบเลื่อนอัตโนมัติสไตล์ตู้อาร์เคดพร้อมไกด์นำสายตาที่ชัดขึ้น"
+      "แก้ไขข้อผิดพลาดและปรับปรุงประสบการณ์การเล่น"
     ]
   }
 }
