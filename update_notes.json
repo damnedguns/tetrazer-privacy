@@ -19,52 +19,84 @@
   },
   "notes": {
     "FR": [
-      "Correctifs et améliorations de confort en jeu."
+      "Contrôles tactiles encore plus réactifs et sensations de jeu améliorées.",
+      "Correctifs et améliorations générales.",
+      "Débloquez votre titre de pilote selon votre progression."
     ],
     "fr": [
-      "Correctifs et améliorations de confort en jeu."
+      "Contrôles tactiles encore plus réactifs et sensations de jeu améliorées.",
+      "Correctifs et améliorations générales.",
+      "Débloquez votre titre de pilote selon votre progression."
     ],
     "EN": [
-      "Bug fixes and gameplay enhancements."
+      "Even more responsive touch controls and gameplay polish.",
+      "Bug fixes and general enhancements.",
+      "Unlock your pilot title as you progress."
     ],
     "en": [
-      "Bug fixes and gameplay enhancements."
+      "Even more responsive touch controls and gameplay polish.",
+      "Bug fixes and general enhancements.",
+      "Unlock your pilot title as you progress."
     ],
     "ES": [
-      "Correcciones de errores y mejoras generales."
+      "Controles táctiles aún más rápidos y mejor sensación de juego.",
+      "Correcciones de errores y mejoras generales.",
+      "Desbloquea tu título de piloto según tu progreso."
     ],
     "es": [
-      "Correcciones de errores y mejoras generales."
+      "Controles táctiles aún más rápidos y mejor sensación de juego.",
+      "Correcciones de errores y mejoras generales.",
+      "Desbloquea tu título de piloto según tu progreso."
     ],
     "IT": [
-      "Correzioni di bug e miglioramenti generali."
+      "Controlli touch ancora più reattivi e gameplay perfezionato.",
+      "Correzioni di bug e miglioramenti generali.",
+      "Sblocca il tuo titolo da pilota in base ai tuoi progressi."
     ],
     "it": [
-      "Correzioni di bug e miglioramenti generali."
+      "Controlli touch ancora più reattivi e gameplay perfezionato.",
+      "Correzioni di bug e miglioramenti generali.",
+      "Sblocca il tuo titolo da pilota in base ai tuoi progressi."
     ],
     "JA": [
-      "不具合の修正とプレイ感の改善。"
+      "タッチ操作がさらに軽快になり、プレイ感を向上。",
+      "不具合の修正と全般的な改善。",
+      "進行に応じてパイロット称号をアンロック。"
     ],
     "ja": [
-      "不具合の修正とプレイ感の改善。"
+      "タッチ操作がさらに軽快になり、プレイ感を向上。",
+      "不具合の修正と全般的な改善。",
+      "進行に応じてパイロット称号をアンロック。"
     ],
     "KO": [
-      "버그 수정 및 게임플레이 개선."
+      "더욱 빨라진 터치 조작과 향상된 플레이 감각.",
+      "버그 수정 및 전반적인 개선.",
+      "진행도에 따라 파일럿 칭호를 해금하세요."
     ],
     "ko": [
-      "버그 수정 및 게임플레이 개선."
+      "더욱 빨라진 터치 조작과 향상된 플레이 감각.",
+      "버그 수정 및 전반적인 개선.",
+      "진행도에 따라 파일럿 칭호를 해금하세요."
     ],
     "ZH": [
-      "问题修复与游戏体验优化。"
+      "触控操作更灵敏，游戏手感进一步提升。",
+      "问题修复与综合优化。",
+      "随着进度解锁专属飞行员称号。"
     ],
     "zh": [
-      "问题修复与游戏体验优化。"
+      "触控操作更灵敏，游戏手感进一步提升。",
+      "问题修复与综合优化。",
+      "随着进度解锁专属飞行员称号。"
     ],
     "TH": [
-      "แก้ไขข้อผิดพลาดและปรับปรุงประสบการณ์การเล่น"
+      "ควบคุมแบบสัมผัสได้ไวขึ้นและปรับปรุงสัมผัสการเล่นให้ดียิ่งขึ้น",
+      "แก้ไขข้อผิดพลาดและปรับปรุงทั่วไป",
+      "ปลดล็อกฉายานักบินตามความก้าวหน้าของคุณ"
     ],
     "th": [
-      "แก้ไขข้อผิดพลาดและปรับปรุงประสบการณ์การเล่น"
+      "ควบคุมแบบสัมผัสได้ไวขึ้นและปรับปรุงสัมผัสการเล่นให้ดียิ่งขึ้น",
+      "แก้ไขข้อผิดพลาดและปรับปรุงทั่วไป",
+      "ปลดล็อกฉายานักบินตามความก้าวหน้าของคุณ"
     ]
   }
 }
