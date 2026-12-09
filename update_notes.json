@@ -1,102 +1,102 @@
 {
   "title": {
-    "FR": "PERFS & TOUCH 1.2.10",
-    "fr": "PERFS & TOUCH 1.2.10",
-    "EN": "PERF & TOUCH 1.2.10",
-    "en": "PERF & TOUCH 1.2.10",
-    "ES": "RENDIMIENTO Y TOUCH 1.2.10",
-    "es": "RENDIMIENTO Y TOUCH 1.2.10",
-    "IT": "PRESTAZIONI E TOUCH 1.2.10",
-    "it": "PRESTAZIONI E TOUCH 1.2.10",
-    "JA": "PERF & TOUCH 1.2.10",
-    "ja": "PERF & TOUCH 1.2.10",
-    "KO": "PERF & TOUCH 1.2.10",
-    "ko": "PERF & TOUCH 1.2.10",
-    "ZH": "PERF & TOUCH 1.2.10",
-    "zh": "PERF & TOUCH 1.2.10",
-    "TH": "PERF & TOUCH 1.2.10",
-    "th": "PERF & TOUCH 1.2.10"
+    "FR": "SENSATIONS ARCADE 1.2.11",
+    "fr": "SENSATIONS ARCADE 1.2.11",
+    "EN": "ARCADE FEEL 1.2.11",
+    "en": "ARCADE FEEL 1.2.11",
+    "ES": "TOQUE ARCADE 1.2.11",
+    "es": "TOQUE ARCADE 1.2.11",
+    "IT": "FEELING ARCADE 1.2.11",
+    "it": "FEELING ARCADE 1.2.11",
+    "JA": "ARCADE FEEL 1.2.11",
+    "ja": "ARCADE FEEL 1.2.11",
+    "KO": "ARCADE FEEL 1.2.11",
+    "ko": "ARCADE FEEL 1.2.11",
+    "ZH": "ARCADE FEEL 1.2.11",
+    "zh": "ARCADE FEEL 1.2.11",
+    "TH": "ARCADE FEEL 1.2.11",
+    "th": "ARCADE FEEL 1.2.11"
   },
   "notes": {
     "FR": [
-      "Optimisations de performances et de mémoire pour un lancement et un jeu plus fluides sur tous les appareils.",
-      "Contrôles tactiles plus confortables et réactifs : grille agrandie, tirs plus fluides et guide visuel.",
-      "Overcharge simplifié en mode Touch (tap direct sur le vaisseau) et améliorations visuelles."
+      "Tirs tactiles encore plus réactifs : tir immédiat même au ras du vaisseau et enchaînements plus rapides.",
+      "Sensations arcade renforcées : impact sur les gros combos, signal sonore Overcharge prêt et objectif du rang suivant.",
+      "Classement mondial avec défilement automatique façon borne d'arcade et guide visuel amélioré."
     ],
     "fr": [
-      "Optimisations de performances et de mémoire pour un lancement et un jeu plus fluides sur tous les appareils.",
-      "Contrôles tactiles plus confortables et réactifs : grille agrandie, tirs plus fluides et guide visuel.",
-      "Overcharge simplifié en mode Touch (tap direct sur le vaisseau) et améliorations visuelles."
+      "Tirs tactiles encore plus réactifs : tir immédiat même au ras du vaisseau et enchaînements plus rapides.",
+      "Sensations arcade renforcées : impact sur les gros combos, signal sonore Overcharge prêt et objectif du rang suivant.",
+      "Classement mondial avec défilement automatique façon borne d'arcade et guide visuel amélioré."
     ],
     "EN": [
-      "Performance and memory optimizations for smoother startup and gameplay across all devices.",
-      "More comfortable and responsive touch controls: larger grid, smoother firing and visual guide.",
-      "Simplified Overcharge in Touch mode (tap directly on your ship) plus visual polish."
+      "Even more responsive touch firing: instant shots even close to the ship and faster rapid taps.",
+      "Enhanced arcade feel: punchy impact on big combos, Overcharge ready chime and next-rank goal.",
+      "World leaderboard with arcade-style auto-scroll and improved visual guide."
     ],
     "en": [
-      "Performance and memory optimizations for smoother startup and gameplay across all devices.",
-      "More comfortable and responsive touch controls: larger grid, smoother firing and visual guide.",
-      "Simplified Overcharge in Touch mode (tap directly on your ship) plus visual polish."
+      "Even more responsive touch firing: instant shots even close to the ship and faster rapid taps.",
+      "Enhanced arcade feel: punchy impact on big combos, Overcharge ready chime and next-rank goal.",
+      "World leaderboard with arcade-style auto-scroll and improved visual guide."
     ],
     "ES": [
-      "Optimizaciones de rendimiento y memoria para un inicio y una partida más fluidos en todos los dispositivos.",
-      "Controles táctiles más cómodos y rápidos: cuadrícula más grande, disparos más fluidos y guía visual.",
-      "Overcharge simplificado en modo Touch (toca directamente tu nave) y mejoras visuales."
+      "Disparos táctiles aún más rápidos: tiro inmediato incluso cerca de la nave y ráfagas más ágiles.",
+      "Sensación arcade reforzada: impacto en grandes combos, aviso sonoro de Overcharge y objetivo del siguiente puesto.",
+      "Clasificación mundial con desplazamiento automático estilo arcade y guía visual mejorada."
     ],
     "es": [
-      "Optimizaciones de rendimiento y memoria para un inicio y una partida más fluidos en todos los dispositivos.",
-      "Controles táctiles más cómodos y rápidos: cuadrícula más grande, disparos más fluidos y guía visual.",
-      "Overcharge simplificado en modo Touch (toca directamente tu nave) y mejoras visuales."
+      "Disparos táctiles aún más rápidos: tiro inmediato incluso cerca de la nave y ráfagas más ágiles.",
+      "Sensación arcade reforzada: impacto en grandes combos, aviso sonoro de Overcharge y objetivo del siguiente puesto.",
+      "Clasificación mundial con desplazamiento automático estilo arcade y guía visual mejorada."
     ],
     "IT": [
-      "Ottimizzazioni di prestazioni e memoria per un avvio e un gameplay più fluidi su tutti i dispositivi.",
-      "Controlli touch più comodi e reattivi: griglia più ampia, tiri più fluidi e guida visiva.",
-      "Overcharge semplificato in modalità Touch (tocca direttamente la nave) e miglioramenti visivi."
+      "Tiri touch ancora più reattivi: fuoco immediato anche vicino alla nave e raffiche più veloci.",
+      "Sensazioni arcade potenziate: impatto sulle grandi combo, segnale sonoro Overcharge pronto e obiettivo grado successivo.",
+      "Classifica mondiale con scorrimento automatico in stile arcade e guida visiva migliorata."
     ],
     "it": [
-      "Ottimizzazioni di prestazioni e memoria per un avvio e un gameplay più fluidi su tutti i dispositivi.",
-      "Controlli touch più comodi e reattivi: griglia più ampia, tiri più fluidi e guida visiva.",
-      "Overcharge semplificato in modalità Touch (tocca direttamente la nave) e miglioramenti visivi."
+      "Tiri touch ancora più reattivi: fuoco immediato anche vicino alla nave e raffiche più veloci.",
+      "Sensazioni arcade potenziate: impatto sulle grandi combo, segnale sonoro Overcharge pronto e obiettivo grado successivo.",
+      "Classifica mondiale con scorrimento automatico in stile arcade e guida visiva migliorata."
     ],
     "JA": [
-      "パフォーマンスとメモリを最適化し、すべての端末でより快適な起動とプレイを実現。",
-      "タッチ操作がより快適で軽快に：グリッド拡大、射撃レスポンス向上、視覚ガイド追加。",
-      "タッチモードのオーバーチャージを簡素化（自機タップで発動）およびビジュアル改善。"
+      "タッチ射撃がさらに軽快に：自機直前でも即座に射撃でき、連打もよりスムーズ。",
+      "アーケード感を強化：大コンボ時のヒット感、オーバーチャージ準備完了サウンド、次の順位目標を表示。",
+      "アーケード風の自動スクロール付きランキングと視認性の高いガイドを改善。"
     ],
     "ja": [
-      "パフォーマンスとメモリを最適化し、すべての端末でより快適な起動とプレイを実現。",
-      "タッチ操作がより快適で軽快に：グリッド拡大、射撃レスポンス向上、視覚ガイド追加。",
-      "タッチモードのオーバーチャージを簡素化（自機タップで発動）およびビジュアル改善。"
+      "タッチ射撃がさらに軽快に：自機直前でも即座に射撃でき、連打もよりスムーズ。",
+      "アーケード感を強化：大コンボ時のヒット感、オーバーチャージ準備完了サウンド、次の順位目標を表示。",
+      "アーケード風の自動スクロール付きランキングと視認性の高いガイドを改善。"
     ],
     "KO": [
-      "성능 및 메모리 최적화로 모든 기기에서 더욱 부드러운 실행과 플레이를 제공합니다.",
-      "더 쾌적하고 반응이 빠른 터치 조작: 더 넓은 그리드, 부드러운 사격 및 시각 가이드 추가.",
-      "터치 모드 오버차지 간편화(기체 직접 탭) 및 비주얼 개선."
+      "더 빨라진 터치 사격: 기체 바로 앞에서도 즉시 발사되며 연타 반응이 더욱 부드러워졌습니다.",
+      "강화된 아케이드 타격감: 대형 콤보 임팩트, 오버차지 준비 알림음 및 다음 순위 목표 표시.",
+      "아케이드 스타일 자동 스크롤 랭킹과 개선된 시각 가이드를 제공합니다."
     ],
     "ko": [
-      "성능 및 메모리 최적화로 모든 기기에서 더욱 부드러운 실행과 플레이를 제공합니다.",
-      "더 쾌적하고 반응이 빠른 터치 조작: 더 넓은 그리드, 부드러운 사격 및 시각 가이드 추가.",
-      "터치 모드 오버차지 간편화(기체 직접 탭) 및 비주얼 개선."
+      "더 빨라진 터치 사격: 기체 바로 앞에서도 즉시 발사되며 연타 반응이 더욱 부드러워졌습니다.",
+      "강화된 아케이드 타격감: 대형 콤보 임팩트, 오버차지 준비 알림음 및 다음 순위 목표 표시.",
+      "아케이드 스타일 자동 스크롤 랭킹과 개선된 시각 가이드를 제공합니다."
     ],
     "ZH": [
-      "性能与内存优化，在所有设备上带来更流畅的启动与游戏体验。",
-      "触控操作更舒适灵敏：更大网格、更流畅的射击体验与视觉引导。",
-      "简化触控模式过载触发（直接点击战机）及画面细节优化。"
+      "触控射击更灵敏：贴近战机也能即时开火，连点叠砖更流畅。",
+      "强化街机打击感：大招连击顿挫、过载就绪音效与下一名次目标提示。",
+      "街机风格自动滚动全球排行榜，并优化新手视觉引导。"
     ],
     "zh": [
-      "性能与内存优化，在所有设备上带来更流畅的启动与游戏体验。",
-      "触控操作更舒适灵敏：更大网格、更流畅的射击体验与视觉引导。",
-      "简化触控模式过载触发（直接点击战机）及画面细节优化。"
+      "触控射击更灵敏：贴近战机也能即时开火，连点叠砖更流畅。",
+      "强化街机打击感：大招连击顿挫、过载就绪音效与下一名次目标提示。",
+      "街机风格自动滚动全球排行榜，并优化新手视觉引导。"
     ],
     "TH": [
-      "ปรับปรุงประสิทธิภาพและหน่วยความจำ เพื่อการเปิดเกมและเล่นที่ลื่นไหลขึ้นบนทุกอุปกรณ์",
-      "ควบคุมแบบสัมผัสได้ถนัดและลื่นไหลขึ้น: ตารางใหญ่ขึ้น ยิงต่อเนื่องขึ้น พร้อมไกด์นำสายตา",
-      "เปิดใช้ Overcharge ในโหมด Touch ได้ง่ายขึ้น (แตะที่ยานโดยตรง) พร้อมปรับปรุงภาพ"
+      "การยิงแบบสัมผัสตอบสนองไวขึ้น: ยิงได้ทันทีแม้ใกล้ยานและกดยิงต่อเนื่องได้เร็วขึ้น",
+      "เพิ่มฟีลอาร์เคด: แรงปะทะตอนคอมโบใหญ่ เสียงแจ้งเตือน Overcharge พร้อม และเป้าหมายอันดับถัดไป",
+      "ตารางคะแนนโลกแบบเลื่อนอัตโนมัติสไตล์ตู้อาร์เคดพร้อมไกด์นำสายตาที่ชัดขึ้น"
     ],
     "th": [
-      "ปรับปรุงประสิทธิภาพและหน่วยความจำ เพื่อการเปิดเกมและเล่นที่ลื่นไหลขึ้นบนทุกอุปกรณ์",
-      "ควบคุมแบบสัมผัสได้ถนัดและลื่นไหลขึ้น: ตารางใหญ่ขึ้น ยิงต่อเนื่องขึ้น พร้อมไกด์นำสายตา",
-      "เปิดใช้ Overcharge ในโหมด Touch ได้ง่ายขึ้น (แตะที่ยานโดยตรง) พร้อมปรับปรุงภาพ"
+      "การยิงแบบสัมผัสตอบสนองไวขึ้น: ยิงได้ทันทีแม้ใกล้ยานและกดยิงต่อเนื่องได้เร็วขึ้น",
+      "เพิ่มฟีลอาร์เคด: แรงปะทะตอนคอมโบใหญ่ เสียงแจ้งเตือน Overcharge พร้อม และเป้าหมายอันดับถัดไป",
+      "ตารางคะแนนโลกแบบเลื่อนอัตโนมัติสไตล์ตู้อาร์เคดพร้อมไกด์นำสายตาที่ชัดขึ้น"
     ]
   }
 }
