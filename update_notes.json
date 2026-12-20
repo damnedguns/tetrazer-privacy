@@ -1,102 +1,70 @@
 {
   "title": {
-    "FR": "OUPSIE",
-    "fr": "OUPSIE",
-    "EN": "OOPSIE",
-    "en": "OOPSIE",
-    "ES": "OOPSIE",
-    "es": "OOPSIE",
-    "IT": "OOPSIE",
-    "it": "OOPSIE",
-    "JA": "OOPSIE",
-    "ja": "OOPSIE",
-    "KO": "OOPSIE",
-    "ko": "OOPSIE",
-    "ZH": "OOPSIE",
-    "zh": "OOPSIE",
-    "TH": "OOPSIE",
-    "th": "OOPSIE"
+    "FR": "ENCORE UN DERNIER FIX",
+    "fr": "ENCORE UN DERNIER FIX",
+    "EN": "ONE LAST FIX",
+    "en": "ONE LAST FIX",
+    "ES": "UN ÚLTIMO ARREGLO",
+    "es": "UN ÚLTIMO ARREGLO",
+    "IT": "UN ULTIMO FIX",
+    "it": "UN ULTIMO FIX",
+    "JA": "最後の修正",
+    "ja": "最後の修正",
+    "KO": "마지막 수정",
+    "ko": "마지막 수정",
+    "ZH": "最后一次修复",
+    "zh": "最后一次修复",
+    "TH": "แก้ไขครั้งสุดท้าย",
+    "th": "แก้ไขครั้งสุดท้าย"
   },
   "notes": {
     "FR": [
-      "On avait oublié la musique du rogue mode ! désolé :)",
-      "Nouveaux bonus et malus rogue + Gameplay amélioré !",
-      "Correction de bugs et améliorations graphiques"
+      "Rétablissement des régressions"
     ],
     "fr": [
-      "On avait oublié la musique du rogue mode ! désolé :)",
-      "Nouveaux bonus et malus rogue + Gameplay amélioré !",
-      "Correction de bugs et améliorations graphiques"
+      "Rétablissement des régressions"
     ],
     "EN": [
-      "We forgot the Rogue mode music! Sorry :)",
-      "New Rogue bonuses & penalties + improved gameplay!",
-      "Bug fixes & graphical enhancements"
+      "Fixed recent regressions"
     ],
     "en": [
-      "We forgot the Rogue mode music! Sorry :)",
-      "New Rogue bonuses & penalties + improved gameplay!",
-      "Bug fixes & graphical enhancements"
+      "Fixed recent regressions"
     ],
     "ES": [
-      "¡Se nos olvidó la música del modo Rogue! Perdón :)",
-      "Nuevos bonus y penalizaciones Rogue + ¡jugabilidad mejorada!",
-      "Corrección de errores y mejoras gráficas"
+      "Corrección de regresiones recientes"
     ],
     "es": [
-      "¡Se nos olvidó la música del modo Rogue! Perdón :)",
-      "Nuevos bonus y penalizaciones Rogue + ¡jugabilidad mejorada!",
-      "Corrección de errores y mejoras gráficas"
+      "Corrección de regresiones recientes"
     ],
     "IT": [
-      "Avevamo dimenticato la musica della modalità Rogue! Scusate :)",
-      "Nuovi bonus e malus Rogue + gameplay migliorato!",
-      "Correzione di bug e miglioramenti grafici"
+      "Ripristino delle regressioni recenti"
     ],
     "it": [
-      "Avevamo dimenticato la musica della modalità Rogue! Scusate :)",
-      "Nuovi bonus e malus Rogue + gameplay migliorato!",
-      "Correzione di bug e miglioramenti grafici"
+      "Ripristino delle regressioni recenti"
     ],
     "JA": [
-      "ローグモードのBGMを入れ忘れていました！ごめんなさい :)",
-      "新ボーナス＆ペナルティ追加＋ゲームプレイ改善！",
-      "不具合修正とグラフィック強化"
+      "発生していた不具合を修正しました"
     ],
     "ja": [
-      "ローグモードのBGMを入れ忘れていました！ごめんなさい :)",
-      "新ボーナス＆ペナルティ追加＋ゲームプレイ改善！",
-      "不具合修正とグラフィック強化"
+      "発生していた不具合を修正しました"
     ],
     "KO": [
-      "로그 모드 음악을 깜빡했네요! 죄송합니다 :)",
-      "새로운 로그 보너스 & 페널티 + 게임플레이 개선!",
-      "버그 수정 및 그래픽 개선"
+      "최근 발생한 오류를 수정했습니다"
     ],
     "ko": [
-      "로그 모드 음악을 깜빡했네요! 죄송합니다 :)",
-      "새로운 로그 보너스 & 페널티 + 게임플레이 개선!",
-      "버그 수정 및 그래픽 개선"
+      "최근 발생한 오류를 수정했습니다"
     ],
     "ZH": [
-      "我们忘了加叛逆模式的音乐了！抱歉 :)",
-      "全新叛逆模式加成与惩罚 + 玩法优化！",
-      "问题修复与画面优化"
+      "修复了近期出现的回退问题"
     ],
     "zh": [
-      "我们忘了加叛逆模式的音乐了！抱歉 :)",
-      "全新叛逆模式加成与惩罚 + 玩法优化！",
-      "问题修复与画面优化"
+      "修复了近期出现的回退问题"
     ],
     "TH": [
-      "ลืมใส่เพลงของโหมด Rogue ซะงั้น! ขอโทษด้วยนะ :)",
-      "เพิ่มโบนัสและบทลงโทษใหม่ใน Rogue + ปรับปรุงเกมเพลย์!",
-      "แก้ไขบั๊กและปรับปรุงกราฟิก"
+      "แก้ไขปัญหาที่เกิดขึ้นล่าสุดแล้ว"
     ],
     "th": [
-      "ลืมใส่เพลงของโหมด Rogue ซะงั้น! ขอโทษด้วยนะ :)",
-      "เพิ่มโบนัสและบทลงโทษใหม่ใน Rogue + ปรับปรุงเกมเพลย์!",
-      "แก้ไขบั๊กและปรับปรุงกราฟิก"
+      "แก้ไขปัญหาที่เกิดขึ้นล่าสุดแล้ว"
     ]
   }
 }
