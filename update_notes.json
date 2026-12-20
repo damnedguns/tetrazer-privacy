@@ -1,102 +1,102 @@
 {
   "title": {
-    "FR": "PILOTE RENÉGAT",
-    "fr": "PILOTE RENÉGAT",
-    "EN": "ROGUE PILOT",
-    "en": "ROGUE PILOT",
-    "ES": "PILOTO RENEGADO",
-    "es": "PILOTO RENEGADO",
-    "IT": "PILOTA RINNEGATO",
-    "it": "PILOTA RINNEGATO",
-    "JA": "ROGUE PILOT",
-    "ja": "ROGUE PILOT",
-    "KO": "ROGUE PILOT",
-    "ko": "ROGUE PILOT",
-    "ZH": "ROGUE PILOT",
-    "zh": "ROGUE PILOT",
-    "TH": "ROGUE PILOT",
-    "th": "ROGUE PILOT"
+    "FR": "OUPSIE",
+    "fr": "OUPSIE",
+    "EN": "OOPSIE",
+    "en": "OOPSIE",
+    "ES": "OOPSIE",
+    "es": "OOPSIE",
+    "IT": "OOPSIE",
+    "it": "OOPSIE",
+    "JA": "OOPSIE",
+    "ja": "OOPSIE",
+    "KO": "OOPSIE",
+    "ko": "OOPSIE",
+    "ZH": "OOPSIE",
+    "zh": "OOPSIE",
+    "TH": "OOPSIE",
+    "th": "OOPSIE"
   },
   "notes": {
     "FR": [
-      "Nouveau mode Pilote renégat : basé sur les réflexes et des bonus sans fin !",
-      "Défi du jour : ajout d'objectifs.",
-      "Overcharge repensé : utilisez-le ou perdez-le !"
+      "Mode Pilote renégat enrichi : nouveaux bonus temporaires, dilemmes malus et musique dédiée !",
+      "Logo japonais animé et effets chrome revisités sur l'écran titre.",
+      "Nouvelle musique d'intro et bandeau de score épuré et centré."
     ],
     "fr": [
-      "Nouveau mode Pilote renégat : basé sur les réflexes et des bonus sans fin !",
-      "Défi du jour : ajout d'objectifs.",
-      "Overcharge repensé : utilisez-le ou perdez-le !"
+      "Mode Pilote renégat enrichi : nouveaux bonus temporaires, dilemmes malus et musique dédiée !",
+      "Logo japonais animé et effets chrome revisités sur l'écran titre.",
+      "Nouvelle musique d'intro et bandeau de score épuré et centré."
     ],
     "EN": [
-      "New Rogue Pilot mode: pure reflexes and endless bonuses!",
-      "Daily Challenge: new objectives added.",
-      "Reworked Overcharge: use it or lose it!"
+      "Enhanced Rogue Pilot mode: new temporary bonuses, penalty dilemmas & dedicated track!",
+      "Animated Japanese logo & refreshed chrome sheen on the title screen.",
+      "New intro music & centered, streamlined score bar."
     ],
     "en": [
-      "New Rogue Pilot mode: pure reflexes and endless bonuses!",
-      "Daily Challenge: new objectives added.",
-      "Reworked Overcharge: use it or lose it!"
+      "Enhanced Rogue Pilot mode: new temporary bonuses, penalty dilemmas & dedicated track!",
+      "Animated Japanese logo & refreshed chrome sheen on the title screen.",
+      "New intro music & centered, streamlined score bar."
     ],
     "ES": [
-      "Nuevo modo Piloto renegado: ¡reflejos puros y bonificaciones sin fin!",
-      "Desafío diario: nuevos objetivos añadidos.",
-      "Overcharge rediseñado: ¡úsalo o piérdelo!"
+      "Modo Piloto renegado mejorado: ¡nuevos bonus temporales, dilemas de penalización y música propia!",
+      "Logo japonés animado y efectos cromados renovados en la pantalla de título.",
+      "Nueva música de intro y barra de puntuación centrada."
     ],
     "es": [
-      "Nuevo modo Piloto renegado: ¡reflejos puros y bonificaciones sin fin!",
-      "Desafío diario: nuevos objetivos añadidos.",
-      "Overcharge rediseñado: ¡úsalo o piérdelo!"
+      "Modo Piloto renegado mejorado: ¡nuevos bonus temporales, dilemas de penalización y música propia!",
+      "Logo japonés animado y efectos cromados renovados en la pantalla de título.",
+      "Nueva música de intro y barra de puntuación centrada."
     ],
     "IT": [
-      "Nuova modalità Pilota rinnegato: riflessi puri e bonus infiniti!",
-      "Sfida del giorno: aggiunti nuovi obiettivi.",
-      "Overcharge ripensato: usalo o perdilo!"
+      "Modalità Pilota rinnegato potenziata: nuovi bonus temporanei, dilemmi malus e musica dedicata!",
+      "Logo giapponese animato ed effetti cromati rinnovati nella schermata del titolo.",
+      "Nuova musica introduttiva e barra del punteggio centrata."
     ],
     "it": [
-      "Nuova modalità Pilota rinnegato: riflessi puri e bonus infiniti!",
-      "Sfida del giorno: aggiunti nuovi obiettivi.",
-      "Overcharge ripensato: usalo o perdilo!"
+      "Modalità Pilota rinnegato potenziata: nuovi bonus temporanei, dilemmi malus e musica dedicata!",
+      "Logo giapponese animato ed effetti cromati rinnovati nella schermata del titolo.",
+      "Nuova musica introduttiva e barra del punteggio centrata."
     ],
     "JA": [
-      "新モード「ローグパイロット」登場：反射神経と無限ボーナスで挑め！",
-      "デイリーチャレンジ：新目標を追加。",
-      "オーバーチャージ刷新：使わなければ消滅！"
+      "ローグパイロット強化：期間限定ボーナス、ペナルティ選択、専用BGMを追加！",
+      "タイトル画面に日本語アニメロゴと新クローム演出を実装。",
+      "新イントロBGMと中央配置のすっきりしたスコア表示。"
     ],
     "ja": [
-      "新モード「ローグパイロット」登場：反射神経と無限ボーナスで挑め！",
-      "デイリーチャレンジ：新目標を追加。",
-      "オーバーチャージ刷新：使わなければ消滅！"
+      "ローグパイロット強化：期間限定ボーナス、ペナルティ選択、専用BGMを追加！",
+      "タイトル画面に日本語アニメロゴと新クローム演出を実装。",
+      "新イントロBGMと中央配置のすっきりしたスコア表示。"
     ],
     "KO": [
-      "신규 '로그 파일럿' 모드: 순수한 반사신경과 끝없는 보너스!",
-      "일일 챌린지: 새로운 목표 추가.",
-      "오버차지 개편: 쓰지 않으면 사라집니다!"
+      "로그 파일럿 모드 강화: 기간제 보너스, 페널티 선택 및 전용 음악 추가!",
+      "타이틀 화면에 일본어 애니메이션 로고와 새로운 크롬 효과 적용.",
+      "새로운 인트로 음악과 중앙 정렬된 점수 바."
     ],
     "ko": [
-      "신규 '로그 파일럿' 모드: 순수한 반사신경과 끝없는 보너스!",
-      "일일 챌린지: 새로운 목표 추가.",
-      "오버차지 개편: 쓰지 않으면 사라집니다!"
+      "로그 파일럿 모드 강화: 기간제 보너스, 페널티 선택 및 전용 음악 추가!",
+      "타이틀 화면에 일본어 애니메이션 로고와 새로운 크롬 효과 적용.",
+      "새로운 인트로 음악과 중앙 정렬된 점수 바."
     ],
     "ZH": [
-      "全新「叛逆飞行员」模式：考验纯粹反应与无限加成！",
-      "每日挑战：新增更多目标。",
-      "过载机制重做：不用就会消失！"
+      "叛逆飞行员模式升级：新增限时加成、惩罚抉择与专属音乐！",
+      "标题界面新增日文动态标志与全新金属反光特效。",
+      "全新开场音乐与居中的精简得分栏。"
     ],
     "zh": [
-      "全新「叛逆飞行员」模式：考验纯粹反应与无限加成！",
-      "每日挑战：新增更多目标。",
-      "过载机制重做：不用就会消失！"
+      "叛逆飞行员模式升级：新增限时加成、惩罚抉择与专属音乐！",
+      "标题界面新增日文动态标志与全新金属反光特效。",
+      "全新开场音乐与居中的精简得分栏。"
     ],
     "TH": [
-      "โหมดใหม่ Pilot Renegade: วัดกันที่ปฏิกิริยาและโบนัสไม่รู้จบ!",
-      "ภารกิจรายวัน: เพิ่มเป้าหมายใหม่",
-      "ปรับโฉม Overcharge: ใช้ก่อนจะหายไป!"
+      "อัปเกรดโหมด Pilot Renegade: โบนัสชั่วคราวใหม่ บทลงโทษ และเพลงเฉพาะโหมด!",
+      "โลโก้ญี่ปุ่นแบบเคลื่อนไหวและเอฟเฟกต์โครเมียมใหม่บนหน้าหลัก",
+      "เพลงเปิดเกมใหม่และแถบคะแนนจัดกึ่งกลางแบบเรียบหรู"
     ],
     "th": [
-      "โหมดใหม่ Pilot Renegade: วัดกันที่ปฏิกิริยาและโบนัสไม่รู้จบ!",
-      "ภารกิจรายวัน: เพิ่มเป้าหมายใหม่",
-      "ปรับโฉม Overcharge: ใช้ก่อนจะหายไป!"
+      "อัปเกรดโหมด Pilot Renegade: โบนัสชั่วคราวใหม่ บทลงโทษ และเพลงเฉพาะโหมด!",
+      "โลโก้ญี่ปุ่นแบบเคลื่อนไหวและเอฟเฟกต์โครเมียมใหม่บนหน้าหลัก",
+      "เพลงเปิดเกมใหม่และแถบคะแนนจัดกึ่งกลางแบบเรียบหรู"
     ]
   }
 }
