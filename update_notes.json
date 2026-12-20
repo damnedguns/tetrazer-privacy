@@ -1,86 +1,102 @@
 {
   "title": {
-    "FR": "PILOTE SOLIDE II",
-    "fr": "PILOTE SOLIDE II",
-    "EN": "SOLID PILOT II",
-    "en": "SOLID PILOT II",
-    "ES": "PILOTO SÓLIDO II",
-    "es": "PILOTO SÓLIDO II",
-    "IT": "PILOTA SOLIDO II",
-    "it": "PILOTA SOLIDO II",
-    "JA": "SOLID PILOT II",
-    "ja": "SOLID PILOT II",
-    "KO": "SOLID PILOT II",
-    "ko": "SOLID PILOT II",
-    "ZH": "SOLID PILOT II",
-    "zh": "SOLID PILOT II",
-    "TH": "SOLID PILOT II",
-    "th": "SOLID PILOT II"
+    "FR": "PILOTE RENÉGAT",
+    "fr": "PILOTE RENÉGAT",
+    "EN": "ROGUE PILOT",
+    "en": "ROGUE PILOT",
+    "ES": "PILOTO RENEGADO",
+    "es": "PILOTO RENEGADO",
+    "IT": "PILOTA RINNEGATO",
+    "it": "PILOTA RINNEGATO",
+    "JA": "ROGUE PILOT",
+    "ja": "ROGUE PILOT",
+    "KO": "ROGUE PILOT",
+    "ko": "ROGUE PILOT",
+    "ZH": "ROGUE PILOT",
+    "zh": "ROGUE PILOT",
+    "TH": "ROGUE PILOT",
+    "th": "ROGUE PILOT"
   },
   "notes": {
     "FR": [
-      "Application nettement allégée pour un téléchargement plus rapide.",
-      "Démarrage plus fluide et optimisations de performances sur tous les appareils."
+      "Nouveau mode Pilote renégat : basé sur les réflexes et des bonus sans fin !",
+      "Défi du jour : ajout d'objectifs.",
+      "Overcharge repensé : utilisez-le ou perdez-le !"
     ],
     "fr": [
-      "Application nettement allégée pour un téléchargement plus rapide.",
-      "Démarrage plus fluide et optimisations de performances sur tous les appareils."
+      "Nouveau mode Pilote renégat : basé sur les réflexes et des bonus sans fin !",
+      "Défi du jour : ajout d'objectifs.",
+      "Overcharge repensé : utilisez-le ou perdez-le !"
     ],
     "EN": [
-      "Significantly lighter app size for faster downloads.",
-      "Faster startup and performance optimizations across all devices."
+      "New Rogue Pilot mode: pure reflexes and endless bonuses!",
+      "Daily Challenge: new objectives added.",
+      "Reworked Overcharge: use it or lose it!"
     ],
     "en": [
-      "Significantly lighter app size for faster downloads.",
-      "Faster startup and performance optimizations across all devices."
+      "New Rogue Pilot mode: pure reflexes and endless bonuses!",
+      "Daily Challenge: new objectives added.",
+      "Reworked Overcharge: use it or lose it!"
     ],
     "ES": [
-      "Aplicación mucho más ligera para una descarga más rápida.",
-      "Inicio más fluido y optimizaciones de rendimiento en todos los dispositivos."
+      "Nuevo modo Piloto renegado: ¡reflejos puros y bonificaciones sin fin!",
+      "Desafío diario: nuevos objetivos añadidos.",
+      "Overcharge rediseñado: ¡úsalo o piérdelo!"
     ],
     "es": [
-      "Aplicación mucho más ligera para una descarga más rápida.",
-      "Inicio más fluido y optimizaciones de rendimiento en todos los dispositivos."
+      "Nuevo modo Piloto renegado: ¡reflejos puros y bonificaciones sin fin!",
+      "Desafío diario: nuevos objetivos añadidos.",
+      "Overcharge rediseñado: ¡úsalo o piérdelo!"
     ],
     "IT": [
-      "App sensibilmente più leggera per un download più rapido.",
-      "Avvio più fluido e ottimizzazioni delle prestazioni su tutti i dispositivi."
+      "Nuova modalità Pilota rinnegato: riflessi puri e bonus infiniti!",
+      "Sfida del giorno: aggiunti nuovi obiettivi.",
+      "Overcharge ripensato: usalo o perdilo!"
     ],
     "it": [
-      "App sensibilmente più leggera per un download più rapido.",
-      "Avvio più fluido e ottimizzazioni delle prestazioni su tutti i dispositivi."
+      "Nuova modalità Pilota rinnegato: riflessi puri e bonus infiniti!",
+      "Sfida del giorno: aggiunti nuovi obiettivi.",
+      "Overcharge ripensato: usalo o perdilo!"
     ],
     "JA": [
-      "アプリ容量を大幅に軽量化し、ダウンロードを高速化。",
-      "起動速度の向上と全端末でのパフォーマンス最適化。"
+      "新モード「ローグパイロット」登場：反射神経と無限ボーナスで挑め！",
+      "デイリーチャレンジ：新目標を追加。",
+      "オーバーチャージ刷新：使わなければ消滅！"
     ],
     "ja": [
-      "アプリ容量を大幅に軽量化し、ダウンロードを高速化。",
-      "起動速度の向上と全端末でのパフォーマンス最適化。"
+      "新モード「ローグパイロット」登場：反射神経と無限ボーナスで挑め！",
+      "デイリーチャレンジ：新目標を追加。",
+      "オーバーチャージ刷新：使わなければ消滅！"
     ],
     "KO": [
-      "더 빠른 다운로드를 위해 앱 용량을 대폭 경량화했습니다.",
-      "모든 기기에서 더 빠른 실행 및 성능 최적화."
+      "신규 '로그 파일럿' 모드: 순수한 반사신경과 끝없는 보너스!",
+      "일일 챌린지: 새로운 목표 추가.",
+      "오버차지 개편: 쓰지 않으면 사라집니다!"
     ],
     "ko": [
-      "더 빠른 다운로드를 위해 앱 용량을 대폭 경량화했습니다.",
-      "모든 기기에서 더 빠른 실행 및 성능 최적화."
+      "신규 '로그 파일럿' 모드: 순수한 반사신경과 끝없는 보너스!",
+      "일일 챌린지: 새로운 목표 추가.",
+      "오버차지 개편: 쓰지 않으면 사라집니다!"
     ],
     "ZH": [
-      "大幅缩减安装包体积，下载更迅速。",
-      "提升启动速度并优化全设备运行性能。"
+      "全新「叛逆飞行员」模式：考验纯粹反应与无限加成！",
+      "每日挑战：新增更多目标。",
+      "过载机制重做：不用就会消失！"
     ],
     "zh": [
-      "大幅缩减安装包体积，下载更迅速。",
-      "提升启动速度并优化全设备运行性能。"
+      "全新「叛逆飞行员」模式：考验纯粹反应与无限加成！",
+      "每日挑战：新增更多目标。",
+      "过载机制重做：不用就会消失！"
     ],
     "TH": [
-      "ลดขนาดแอปลงอย่างมากเพื่อการดาวน์โหลดที่รวดเร็วยิ่งขึ้น",
-      "เปิดเกมได้เร็วขึ้นพร้อมปรับปรุงประสิทธิภาพบนทุกอุปกรณ์"
+      "โหมดใหม่ Pilot Renegade: วัดกันที่ปฏิกิริยาและโบนัสไม่รู้จบ!",
+      "ภารกิจรายวัน: เพิ่มเป้าหมายใหม่",
+      "ปรับโฉม Overcharge: ใช้ก่อนจะหายไป!"
     ],
     "th": [
-      "ลดขนาดแอปลงอย่างมากเพื่อการดาวน์โหลดที่รวดเร็วยิ่งขึ้น",
-      "เปิดเกมได้เร็วขึ้นพร้อมปรับปรุงประสิทธิภาพบนทุกอุปกรณ์"
+      "โหมดใหม่ Pilot Renegade: วัดกันที่ปฏิกิริยาและโบนัสไม่รู้จบ!",
+      "ภารกิจรายวัน: เพิ่มเป้าหมายใหม่",
+      "ปรับโฉม Overcharge: ใช้ก่อนจะหายไป!"
     ]
   }
 }
