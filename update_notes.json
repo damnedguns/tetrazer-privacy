@@ -19,68 +19,52 @@
   },
   "notes": {
     "FR": [
-      "Jouabilité améliorée en mode Rogue",
-      "6 nouveaux bonus et malus (Temps figé, Onde de choc, Aimant, Brouillard…)"
+      "Ajustements et corrections de bugs en mode Pilote Renégat"
     ],
     "fr": [
-      "Jouabilité améliorée en mode Rogue",
-      "6 nouveaux bonus et malus (Temps figé, Onde de choc, Aimant, Brouillard…)"
+      "Ajustements et corrections de bugs en mode Pilote Renégat"
     ],
     "EN": [
-      "Improved Rogue mode gameplay",
-      "6 new bonuses & penalties (Time Freeze, Shockwave, Magnet, Top Fog…)"
+      "Gameplay adjustments and bug fixes in Rogue Pilot mode"
     ],
     "en": [
-      "Improved Rogue mode gameplay",
-      "6 new bonuses & penalties (Time Freeze, Shockwave, Magnet, Top Fog…)"
+      "Gameplay adjustments and bug fixes in Rogue Pilot mode"
     ],
     "ES": [
-      "Jugabilidad mejorada en el modo Rogue",
-      "6 nuevos bonus y penalizaciones (Tiempo congelado, Onda de choque, Imán, Niebla…)"
+      "Ajustes y correcciones de errores en el modo Piloto Renegado"
     ],
     "es": [
-      "Jugabilidad mejorada en el modo Rogue",
-      "6 nuevos bonus y penalizaciones (Tiempo congelado, Onda de choque, Imán, Niebla…)"
+      "Ajustes y correcciones de errores en el modo Piloto Renegado"
     ],
     "IT": [
-      "Gameplay migliorato in modalità Rogue",
-      "6 nuovi bonus e malus (Tempo bloccato, Onda d'urto, Magnete, Nebbia…)"
+      "Regolazioni e correzioni di bug nella modalità Pilota Rinnegato"
     ],
     "it": [
-      "Gameplay migliorato in modalità Rogue",
-      "6 nuovi bonus e malus (Tempo bloccato, Onda d'urto, Magnete, Nebbia…)"
+      "Regolazioni e correzioni di bug nella modalità Pilota Rinnegato"
     ],
     "JA": [
-      "ローグモードのゲームプレイを改善",
-      "6つの新ボーナス＆ペナルティ追加（時間停止、衝撃波、磁石、上空フォグなど）"
+      "ローグパイロットモードの調整と不具合修正"
     ],
     "ja": [
-      "ローグモードのゲームプレイを改善",
-      "6つの新ボーナス＆ペナルティ追加（時間停止、衝撃波、磁石、上空フォグなど）"
+      "ローグパイロットモードの調整と不具合修正"
     ],
     "KO": [
-      "로그 모드 게임플레이 개선",
-      "6가지 신규 보너스 & 페널티 추가 (시간 정지, 충격파, 자석, 안개 등)"
+      "로그 파일럿 모드 조정 및 버그 수정"
     ],
     "ko": [
-      "로그 모드 게임플레이 개선",
-      "6가지 신규 보너스 & 페널티 추가 (시간 정지, 충격파, 자석, 안개 등)"
+      "로그 파일럿 모드 조정 및 버그 수정"
     ],
     "ZH": [
-      "优化叛逆模式玩法体验",
-      "新增6种加成与惩罚（时间冻结、冲击波、磁铁、顶部迷雾等）"
+      "叛逆飞行员模式调整与错误修复"
     ],
     "zh": [
-      "优化叛逆模式玩法体验",
-      "新增6种加成与惩罚（时间冻结、冲击波、磁铁、顶部迷雾等）"
+      "叛逆飞行员模式调整与错误修复"
     ],
     "TH": [
-      "ปรับปรุงเกมเพลย์ในโหมด Rogue",
-      "เพิ่มโบนัสและบทลงโทษใหม่ 6 แบบ (หยุดเวลา, คลื่นกระแทก, แม่เหล็ก, หมอก…)"
+      "ปรับปรุงและแก้ไขบั๊กในโหมดนักบินนอกกฎ"
     ],
     "th": [
-      "ปรับปรุงเกมเพลย์ในโหมด Rogue",
-      "เพิ่มโบนัสและบทลงโทษใหม่ 6 แบบ (หยุดเวลา, คลื่นกระแทก, แม่เหล็ก, หมอก…)"
+      "ปรับปรุงและแก้ไขบั๊กในโหมดนักบินนอกกฎ"
     ]
   }
 }
