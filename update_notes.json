@@ -1,70 +1,62 @@
 {
   "title": {
-    "FR": "PILOTE RENÉGAT +",
-    "fr": "PILOTE RENÉGAT +",
-    "EN": "ROGUE PILOT +",
-    "en": "ROGUE PILOT +",
-    "ES": "PILOTO RENEGADO +",
-    "es": "PILOTO RENEGADO +",
-    "IT": "PILOTA RINNEGATO +",
-    "it": "PILOTA RINNEGATO +",
-    "JA": "反逆のパイロット +",
-    "ja": "反逆のパイロット +",
-    "KO": "로그 파일럿 +",
-    "ko": "로그 파일럿 +",
-    "ZH": "叛逆飞行员 +",
-    "zh": "叛逆飞行员 +",
-    "TH": "นักบินกบฏ +",
-    "th": "นักบินกบฏ +"
+    "FR": "AU CŒUR DU SOLEIL (1.2.19)",
+    "fr": "AU CŒUR DU SOLEIL (1.2.19)",
+    "EN": "INTO THE SUN (1.2.19)",
+    "en": "INTO THE SUN (1.2.19)",
+    "ES": "EN EL CORAZÓN DEL SOL (1.2.19)",
+    "es": "EN EL CORAZÓN DEL SOL (1.2.19)",
+    "IT": "NEL CUORE DEL SOLE (1.2.19)",
+    "it": "NEL CUORE DEL SOLE (1.2.19)"
   },
   "notes": {
     "FR": [
-      "Ajustements et corrections de bugs en mode Pilote Renégat"
+      "Nouveau décor « Au cœur du Soleil » en mode Renégat.",
+      "Nouvelle cellule explosive dans les formes.",
+      "Défi accru en mode Renégat.",
+      "Taille de l'application allégée."
     ],
     "fr": [
-      "Ajustements et corrections de bugs en mode Pilote Renégat"
+      "Nouveau décor « Au cœur du Soleil » en mode Renégat.",
+      "Nouvelle cellule explosive dans les formes.",
+      "Défi accru en mode Renégat.",
+      "Taille de l'application allégée."
     ],
     "EN": [
-      "Gameplay adjustments and bug fixes in Rogue Pilot mode"
+      "New \"Into the Sun\" environment in Rogue Pilot mode.",
+      "New explosive cell inside shapes.",
+      "Increased challenge in Rogue Pilot mode.",
+      "Lighter app size."
     ],
     "en": [
-      "Gameplay adjustments and bug fixes in Rogue Pilot mode"
+      "New \"Into the Sun\" environment in Rogue Pilot mode.",
+      "New explosive cell inside shapes.",
+      "Increased challenge in Rogue Pilot mode.",
+      "Lighter app size."
     ],
     "ES": [
-      "Ajustes y correcciones de errores en el modo Piloto Renegado"
+      "Nuevo escenario «En el corazón del Sol» en modo Renegado.",
+      "Nueva célula explosiva dentro de las formas.",
+      "Mayor desafío en modo Renegado.",
+      "Tamaño de la aplicación reducido."
     ],
     "es": [
-      "Ajustes y correcciones de errores en el modo Piloto Renegado"
+      "Nuevo escenario «En el corazón del Sol» en modo Renegado.",
+      "Nueva célula explosiva dentro de las formas.",
+      "Mayor desafío en modo Renegado.",
+      "Tamaño de la aplicación reducido."
     ],
     "IT": [
-      "Regolazioni e correzioni di bug nella modalità Pilota Rinnegato"
+      "Nuovo scenario «Nel cuore del Sole» in modalità Rinnegato.",
+      "Nuova cella esplosiva nelle forme.",
+      "Sfida aumentata in modalità Rinnegato.",
+      "Dimensioni dell'app ridotte."
     ],
     "it": [
-      "Regolazioni e correzioni di bug nella modalità Pilota Rinnegato"
-    ],
-    "JA": [
-      "ローグパイロットモードの調整と不具合修正"
-    ],
-    "ja": [
-      "ローグパイロットモードの調整と不具合修正"
-    ],
-    "KO": [
-      "로그 파일럿 모드 조정 및 버그 수정"
-    ],
-    "ko": [
-      "로그 파일럿 모드 조정 및 버그 수정"
-    ],
-    "ZH": [
-      "叛逆飞行员模式调整与错误修复"
-    ],
-    "zh": [
-      "叛逆飞行员模式调整与错误修复"
-    ],
-    "TH": [
-      "ปรับปรุงและแก้ไขบั๊กในโหมดนักบินนอกกฎ"
-    ],
-    "th": [
-      "ปรับปรุงและแก้ไขบั๊กในโหมดนักบินนอกกฎ"
+      "Nuovo scenario «Nel cuore del Sole» in modalità Rinnegato.",
+      "Nuova cella esplosiva nelle forme.",
+      "Sfida aumentata in modalità Rinnegato.",
+      "Dimensioni dell'app ridotte."
     ]
   }
 }
